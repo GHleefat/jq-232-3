@@ -11,8 +11,8 @@ export const GRID_ROWS = 16;
 export const GRID_COLS = 20;
 export const CELL_SIZE = 36;
 export const MAX_FUEL = 100;
-export const FUEL_PER_MOVE = 2;
-export const FUEL_REFILL = 50;
+export const FUEL_PER_MOVE = 1;
+export const FUEL_REFILL = 80;
 
 export function createInitialGrid(): {
   grid: Cell[][];
@@ -110,6 +110,10 @@ export function createInitialGrid(): {
     { x: 2, y: 11 },
     { x: 16, y: 6 },
     { x: 11, y: 14 },
+    { x: 5, y: 5 },
+    { x: 17, y: 10 },
+    { x: 0, y: 3 },
+    { x: 13, y: 0 },
   ];
 
   fuelPositions.forEach(({ x, y }) => {

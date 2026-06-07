@@ -1,4 +1,4 @@
-import { Fuel, RefreshCw, AlertTriangle } from 'lucide-react';
+import { Fuel, RefreshCw, AlertTriangle } from "lucide-react";
 
 interface OutOfFuelPanelProps {
   onRestart: () => void;
@@ -21,7 +21,8 @@ export function OutOfFuelPanel({ onRestart }: OutOfFuelPanelProps) {
           <div>
             <p className="text-sm font-medium text-orange-800 mb-1">温馨提示</p>
             <p className="text-sm text-orange-700">
-              记得规划好路线，及时拾取地图上的油桶 ⛽ 进行补给！每桶油可以恢复 50% 油量。
+              记得规划好路线，及时拾取地图上的油桶 ⛽ 进行补给！每桶油可以恢复
+              80% 油量。
             </p>
           </div>
         </div>
